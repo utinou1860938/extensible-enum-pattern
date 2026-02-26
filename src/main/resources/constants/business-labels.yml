@@ -1,0 +1,13 @@
+app:
+  option-enum:
+    base-package: com.example.demo  # ルートパッケージ
+
+business:
+  labels:
+    approval-status:
+      PENDING: "申請中"
+      APPROVED: "承認済"
+      REJECTED: "却下"
+    payment-method:
+      CREDIT: "クレジット"
+      CASH: "現金"
